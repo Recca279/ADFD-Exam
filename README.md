@@ -17,3 +17,7 @@ cd frontend
 flutter pub get
 flutter run
 ```
+
+## Screenshot
+
+![Home Page](screenshots/home_page.jpg)
