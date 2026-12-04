@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+*.iml
+backend/target/
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
